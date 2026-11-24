@@ -1,6 +1,6 @@
 ## OverTheWire Bandit – Linux Practical Exercises
 
-Completed hands-on challenges on the OverTheWire Bandit platform to develop Linux command-line skills.
+Completed hands-on challenges on the OverTheWire Bandit platform to develop Linux command-line skills and practical problem-solving abilities.
 
 ### Completed Challenges
 
@@ -13,10 +13,15 @@ Completed hands-on challenges on the OverTheWire Bandit platform to develop Linu
 - [x] Level 6 → 7: Searching files by owner, group and size
 - [x] Level 7 → 8: Searching text with grep
 - [x] Level 8 → 9: Finding unique lines with sort and uniq
+- [x] Level 9 → 10: Extracting readable strings from binary files
+- [x] Level 10 → 11: Decoding Base64 data
+- [x] Level 11 → 12: Decoding ROT13
+- [x] Level 12 → 13: Hexadecimal conversion and multi-layer file decompression
+- [ ] Level 13 → 14: SSH authentication using a private key
 
-### Linux Commands Practiced
+### Linux Commands and Tools Practiced
 
-- `ssh` – Connecting to remote Linux systems
+- `ssh` – Remote server connections
 - `pwd` – Displaying the current directory
 - `ls -la` – Listing files, including hidden files
 - `cd` – Navigating directories
@@ -25,19 +30,24 @@ Completed hands-on challenges on the OverTheWire Bandit platform to develop Linu
 - `find` – Searching files using specific criteria
 - `grep` – Searching for text inside files
 - `sort` – Sorting lines of text
-- `uniq -u` – Displaying lines that occur only once
-- `|` – Passing command output to another command
-- `2>/dev/null` – Redirecting error output
+- `uniq -u` – Finding unique lines
+- `strings` – Extracting readable strings
+- `base64 -d` – Decoding Base64 data
+- `tr` – Character translation and ROT13 decoding
+- `xxd` – Hexadecimal conversion
+- `gzip`, `bzip2`, `tar` – File decompression and archive handling
 
 ### Key Learning Outcomes
 
 - Linux filesystem navigation.
 - File ownership, groups and permissions.
-- Searching files using multiple conditions.
+- Advanced file searching.
 - Text processing and command pipelines.
+- Data encoding and decoding.
+- Identifying file formats.
+- Multi-layer archive extraction and decompression.
 - Remote access using SSH.
-- Basic Linux command-line troubleshooting.
 
 ### Security Note
 
-No passwords, credentials or sensitive challenge solutions are stored in this repository.
+No passwords, credentials, private keys or sensitive challenge solutions are stored in this repository.
