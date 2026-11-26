@@ -1,6 +1,6 @@
 ## OverTheWire Bandit – Linux Practical Exercises
 
-Completed hands-on challenges on the OverTheWire Bandit platform to develop Linux command-line skills and practical problem-solving abilities.
+Completed hands-on challenges on the OverTheWire Bandit platform to develop Linux command-line skills, networking fundamentals and practical problem-solving abilities.
 
 ### Completed Challenges
 
@@ -17,11 +17,16 @@ Completed hands-on challenges on the OverTheWire Bandit platform to develop Linu
 - [x] Level 10 → 11: Decoding Base64 data
 - [x] Level 11 → 12: Decoding ROT13
 - [x] Level 12 → 13: Hexadecimal conversion and multi-layer file decompression
-- [ ] Level 13 → 14: SSH authentication using a private key
+- [x] Level 13 → 14: SSH authentication using a private key
+- [x] Level 14 → 15: Sending data to a network service using Netcat
+- [x] Level 15 → 16: Establishing encrypted connections using OpenSSL and SSL/TLS
+- [x] Level 16 → 17: Network port scanning with Nmap and SSH private key authentication
+- [x] Level 17 → 18: Comparing files and identifying differences using diff
 
 ### Linux Commands and Tools Practiced
 
-- `ssh` – Remote server connections
+- `ssh` – Remote server connections and key-based authentication
+- `scp` – Secure file transfers
 - `pwd` – Displaying the current directory
 - `ls -la` – Listing files, including hidden files
 - `cd` – Navigating directories
@@ -36,6 +41,11 @@ Completed hands-on challenges on the OverTheWire Bandit platform to develop Linu
 - `tr` – Character translation and ROT13 decoding
 - `xxd` – Hexadecimal conversion
 - `gzip`, `bzip2`, `tar` – File decompression and archive handling
+- `chmod` – Changing file permissions
+- `diff` – Comparing files and identifying differences
+- `nc` (Netcat) – Communicating with network services
+- `openssl` – Establishing SSL/TLS connections
+- `nmap` – Scanning network ports and identifying services
 
 ### Key Learning Outcomes
 
@@ -46,7 +56,12 @@ Completed hands-on challenges on the OverTheWire Bandit platform to develop Linu
 - Data encoding and decoding.
 - Identifying file formats.
 - Multi-layer archive extraction and decompression.
-- Remote access using SSH.
+- SSH authentication using private keys.
+- Secure file transfers using SCP.
+- Basic TCP network communication.
+- Understanding encrypted connections and SSL/TLS.
+- Network port scanning and service identification.
+- Comparing files and analyzing differences.
 
 ### Security Note
 
